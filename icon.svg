@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0c0e12"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#283040" stroke-width="8"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#d6a84f" stroke-opacity="0.22" stroke-width="6"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Crossed Dual Blades -->
+    <path d="M138 374 L350 132 L374 126 L368 150 L156 392 Z" fill="#ede7dc" fill-opacity="0.92" stroke="#d6a84f" stroke-width="6"/>
+    <path d="M374 374 L162 132 L138 126 L144 150 L356 392 Z" fill="#ede7dc" fill-opacity="0.72" stroke="#d6a84f" stroke-width="6"/>
+    <!-- Hilts -->
+    <path d="M126 348 L178 400" stroke="#d6a84f" stroke-width="14"/>
+    <path d="M386 348 L334 400" stroke="#d6a84f" stroke-width="14"/>
+    <!-- Jade Plume Center -->
+    <path d="M256 116 C284 176 286 244 256 320 C226 244 228 176 256 116 Z" fill="#3ec49a" fill-opacity="0.88" stroke="#0c0e12" stroke-width="6"/>
+    <path d="M256 138 L256 306" stroke="#0c0e12" stroke-width="5"/>
+  </g>
+</svg>
